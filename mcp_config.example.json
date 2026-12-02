@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "code-context": {
+      "command": "/path/to/code_mcp/.venv/bin/python",
+      "args": [
+        "/path/to/code_mcp/mcp_server.py",
+        "serve",
+        "--repo",
+        "/path/to/your/repository"
+      ],
+      "env": {
+        "CODE_MCP_EMBEDDING_PROVIDER": "local"
+      }
+    }
+  }
+}
